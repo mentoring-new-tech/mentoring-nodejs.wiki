@@ -9,7 +9,6 @@ In order to start to contribute with our project, you must set it in your local 
 ```
 git clone git@github.com:mentoring-new-tech/mentoring-nodejs.git
 Cloning into 'mentoring-nodejs'...
-Enter passphrase for key '/Users/gportog@br.ibm.com/.ssh/id_rsa':
 remote: Enumerating objects: 5, done.
 remote: Counting objects: 100% (5/5), done.
 remote: Compressing objects: 100% (5/5), done.
